@@ -1,10 +1,10 @@
 === Block AI Crawlers ===
 Contributors: lastsplash
 Tags: ai, robots.txt, chatgpt, crawlers
-Requires at least: 7.0
-Tested up to: 7.1
+Requires at least: 7.1
+Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.6.3
+Stable tag: 1.6.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -108,6 +108,11 @@ You can test by running the following on the command line:
 
 
 == Changelog ==
+
+= 1.6.4 - 12/17/2026 =
+- Add: Sync blocked crawler list from ai.robots.txt (12 new crawlers)
+- Update: Tested up to WordPress 7.2
+- Update: Require WordPress 7.1 or later
 
 = 1.6.3 - 11/01/2026 =
 - Add: Sync blocked crawler list from ai.robots.txt (39 new crawlers)
