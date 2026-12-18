@@ -29,7 +29,7 @@ jobs:
             || echo "::warning::Could not re-enable workflow; the schedule may be disabled after 60 days of inactivity."
 
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Compare upstream SHA and open issue if needed
         env:
