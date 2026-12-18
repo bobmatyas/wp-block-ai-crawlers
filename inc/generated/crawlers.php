@@ -1,13 +1,17 @@
 <?php
 /**
  * Auto-generated from ai.robots.txt robots.json. Do not edit.
- * Upstream-SHA: 1aee98013ad05aa8552a519116e903116329c4f7
+ * Upstream-SHA: ea03e8e776b30f895b2d3a1f7d313376e35f6ce1
  * Source: https://github.com/ai-robots-txt/ai.robots.txt
  *
  * @package Block_AI_Crawlers
  */
 
 return array(
+	'__usage_ai-training' => array(
+		'description' => '`__usage_ai-training` is a policy token defined in an [Internet Draft](https://datatracker.ietf.org/doc/draft-kelley-aipref-training-preference-signal/) that Anthropic\'s Kevin Kelley submitted to the AI Preferences working group at the IETF to show a preference against crawling data for AI training.',
+		'link'        => 'https://datatracker.ietf.org/doc/draft-kelley-aipref-training-preference-signal/',
+	),
 	'AddSearchBot' => array(
 		'description' => 'AddSearchBot is a web crawler that indexes website content for AddSearch\'s AI-powered site search solution, collecting data to provide fast and accurate search results. More info can be found at https://knownagents.com/agents/addsearchbot',
 		'link'        => 'https://knownagents.com/agents/addsearchbot',
@@ -29,7 +33,7 @@ return array(
 		'link'        => 'https://allenai.org/crawler',
 	),
 	'AI2Bot-DeepResearchEval' => array(
-		'description' => 'Ai2Bot-DeepResearchEval is operated by Ai2, a non-profit AI research institute. It\'s used to collect and scan resources used in deep research queries performed by Ai2\'s o… More info can be found at https://knownagents.com/agents/ai2bot-deepresearcheval',
+		'description' => 'AI2Bot-DeepResearchEval retrieves resources used to evaluate deep-research queries performed by Ai2\'s open-source models. More info can be found at https://knownagents.com/agents/ai2bot-deepresearcheval',
 		'link'        => 'https://knownagents.com/agents/ai2bot-deepresearcheval',
 	),
 	'Ai2Bot-Dolma' => array(
@@ -168,6 +172,10 @@ return array(
 		'description' => 'ChatGPT-User is OpenAI\'s web crawler that visits websites when ChatGPT users request information. This enables ChatGPT to include links in its responses. More info can be found at https://knownagents.com/agents/chatgpt-user',
 		'link'        => 'https://openai.com',
 	),
+	'Claude-Agent' => array(
+		'description' => 'Claude-Agent is Anthropic\'s cloud browser agent for Claude Duet. It navigates websites and completes multi-step tasks on behalf of users. More info can be found at https://knownagents.com/agents/claude-agent',
+		'link'        => 'https://knownagents.com/agents/claude-agent',
+	),
 	'Claude-Code' => array(
 		'description' => 'Claude Code is an AI coding agent by Anthropic that can build, debug, and ship code directly from the terminal, handling tasks like codebase onboarding, multi-file edits,… More info can be found at https://knownagents.com/agents/claude-code',
 		'link'        => 'https://knownagents.com/agents/claude-code',
@@ -257,7 +265,7 @@ return array(
 		'link'        => 'https://www.diffbot.com/',
 	),
 	'Diffbot-User' => array(
-		'description' => 'Diffbot-User is used by requests originating on behalf of a human user browsing a URL using Diffbot software, in response to their input. Documented by Diffbot at https://docs.diffbot.com/docs/does-crawl-respect-robotstxt',
+		'description' => 'Diffbot-User fetches URLs on behalf of human users interacting with Diffbot software. More info can be found at https://knownagents.com/agents/diffbot-user',
 		'link'        => 'https://www.diffbot.com/',
 	),
 	'Dot' => array(
@@ -320,6 +328,10 @@ return array(
 		'description' => 'FirecrawlAgent is a web crawler operated by Firecrawl that extracts web content and converts it into structured data for use in LLM and AI applications. More info can be found at https://knownagents.com/agents/firecrawlagent',
 		'link'        => 'https://knownagents.com/agents/firecrawlagent',
 	),
+	'FreeSerpAIBot' => array(
+		'description' => 'Crawler for free web search & SERP API built for AI agents. More info can be found at https://freeserp.ai',
+		'link'        => 'https://freeserp.ai',
+	),
 	'FriendlyCrawler' => array(
 		'description' => 'Unclear who the operator is; but data is used for training/machine learning.',
 		'link'        => '',
@@ -331,6 +343,10 @@ return array(
 	'Gemini-Deep-Research' => array(
 		'description' => 'Gemini-Deep-Research is the agent responsible for collecting and scanning resources used in Google Gemini\'s Deep Research feature, which acts as a personal research assis… More info can be found at https://knownagents.com/agents/gemini-deep-research',
 		'link'        => 'https://knownagents.com/agents/gemini-deep-research',
+	),
+	'GeneralRetrievalBot' => array(
+		'description' => 'GeneralRetrievalBot collects public web pages for General Retrieval, a search service for AI agents.',
+		'link'        => '',
 	),
 	'Google-Agent' => array(
 		'description' => 'Google-Agent is used by agents hosted on Google infrastructure to navigate the web and perform actions upon user request. More info can be found at https://knownagents.com/agents/google-agent',
@@ -352,8 +368,12 @@ return array(
 		'description' => 'Gemini CLI is an AI coding agent by Google that can query and edit large codebases, generate apps from images or PDFs, and automate complex workflows directly from the te… More info can be found at https://knownagents.com/agents/google-gemini-cli',
 		'link'        => 'https://knownagents.com/agents/google-gemini-cli',
 	),
+	'Google-GeminiNotebook' => array(
+		'description' => 'Google-GeminiNotebook fetches individual URLs that users add as sources in Gemini Notebook so Google can analyze and summarize their content. More info can be found at https://knownagents.com/agents/google-gemininotebook',
+		'link'        => 'https://knownagents.com/agents/google-gemininotebook',
+	),
 	'Google-NotebookLM' => array(
-		'description' => 'Google-NotebookLM is an AI-powered research and note-taking assistant that helps users synthesize information from uploaded sources like documents, transcripts, or web co… More info can be found at https://knownagents.com/agents/google-notebooklm',
+		'description' => 'Google-NotebookLM is Google\'s former Gemini Notebook fetcher identifier that continues to retrieve source URLs users add to their notebooks. More info can be found at https://knownagents.com/agents/google-notebooklm',
 		'link'        => 'https://knownagents.com/agents/google-notebooklm',
 	),
 	'GoogleAgent-Mariner' => array(
@@ -392,9 +412,17 @@ return array(
 		'description' => 'Used to collect publicly available web content to support the training of Grok AI models.',
 		'link'        => 'https://x.ai',
 	),
+	'Haiku-SearchBot' => array(
+		'description' => 'Haiku-SearchBot retrieves webpages in response to user requests through Haiku\'s legal AI services. More info can be found at https://knownagents.com/agents/haiku-searchbot',
+		'link'        => 'https://knownagents.com/agents/haiku-searchbot',
+	),
 	'HarkBot' => array(
 		'description' => 'HarkBot visits web pages on behalf of signed-in Hark users as Hark carries out research, form-filling, and account actions. More info can be found at https://knownagents.com/agents/harkbot',
 		'link'        => 'https://knownagents.com/agents/harkbot',
+	),
+	'HatchFeed' => array(
+		'description' => 'HatchFeed is the link-preview fetcher of Meta\'s Muse AI agent; https://agent.meta.ai in its user agent redirects to muse.ai. It fetches a page and its Open Graph images when Muse needs them for a user.',
+		'link'        => 'https://agent.meta.ai',
 	),
 	'HenkBot' => array(
 		'description' => 'Henkbot crawls the web on behalf of Valyu, an AI search infrastructure provider that indexes content for use in AI-powered retrieval pipelines. More info can be found at https://knownagents.com/agents/henkbot',
@@ -492,6 +520,10 @@ return array(
 		'description' => 'Lightpanda is a custom-built headless browser designed for AI and automation.',
 		'link'        => 'https://github.com/lightpanda-io/browser/issues/3156#issuecomment-5217843616',
 	),
+	'Liner-User' => array(
+		'description' => 'Liner-User fetches web content for Liner to answer user questions with cited information. More info can be found at https://knownagents.com/agents/liner-user',
+		'link'        => 'https://knownagents.com/agents/liner-user',
+	),
 	'LinerBot' => array(
 		'description' => 'LinerBot is the web crawler used by Liner AI assistant to gather information from academic sources and websites to provide accurate answers with line-by-line source citat… More info can be found at https://knownagents.com/agents/linerbot',
 		'link'        => 'https://knownagents.com/agents/linerbot',
@@ -527,6 +559,10 @@ return array(
 	'meta-webindexer' => array(
 		'description' => 'As per their documentation, "The Meta-WebIndexer crawler navigates the web to improve Meta AI search result quality for users. In doing so, Meta analyzes online content to enhance the relevance and accuracy of Meta AI. Allowing Meta-WebIndexer in your robots.txt file helps us cite and link to your content in Meta AI\'s responses."',
 		'link'        => 'https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/',
+	),
+	'MiniMaxAgent' => array(
+		'description' => 'MiniMaxAgent browses and uses online information to complete complex user-directed tasks in MiniMax Agent. More info can be found at https://knownagents.com/agents/minimax-agent',
+		'link'        => 'https://knownagents.com/agents/minimax-agent',
 	),
 	'MistralAI-Index' => array(
 		'description' => 'MistralAI-Index is Mistral AI\'s indexing crawler. It collects web content for Mistral\'s search index (the source behind Le Chat\'s answers). Mistral states the content is not used for generative AI training. Documented at https://docs.mistral.ai/robots',
@@ -581,7 +617,7 @@ return array(
 		'link'        => 'https://knownagents.com/agents/google-notebooklm',
 	),
 	'NovaAct' => array(
-		'description' => 'Nova Act is an AI agent created by Amazon that can use a web browser. It can intelligently navigate and interact with websites to complete multi-step tasks on behalf of a… More info can be found at https://knownagents.com/agents/novaact',
+		'description' => 'NovaAct is Amazon\'s browser-using agent for navigating websites and completing multi-step tasks on behalf of users. More info can be found at https://knownagents.com/agents/novaact',
 		'link'        => 'https://knownagents.com/agents/novaact',
 	),
 	'OAI-AdsBot' => array(
@@ -629,7 +665,7 @@ return array(
 		'link'        => 'https://knownagents.com/agents/payhawk-invoice-fetching-agent',
 	),
 	'Perplexity-User' => array(
-		'description' => 'Perplexity-User supports user actions within Perplexity. When users ask Perplexity a question, it might visit a web page to help provide an accurate answer and include a … More info can be found at https://knownagents.com/agents/perplexity-user',
+		'description' => 'Perplexity-User retrieves webpages in response to user requests so Perplexity can answer questions using current information from those pages. More info can be found at https://knownagents.com/agents/perplexity-user',
 		'link'        => 'https://www.perplexity.ai/',
 	),
 	'PerplexityBot' => array(
@@ -716,9 +752,21 @@ return array(
 		'description' => 'AI product training.',
 		'link'        => 'https://www.sidetrade.com',
 	),
+	'Sofya-User' => array(
+		'description' => 'When someone using Sofya asks for a page, for example an AI agent reading a link its user gave it, Sofya-User user agent is used.',
+		'link'        => 'https://sofya.co',
+	),
+	'SofyaBot' => array(
+		'description' => 'SofyaBot is the web crawler for Sofya. It builds Sofya\'s own search index, served at search.sofya.co.',
+		'link'        => 'https://sofya.co',
+	),
 	'Spider' => array(
 		'description' => 'Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/spider',
 		'link'        => 'https://knownagents.com/agents/spider',
+	),
+	'SunriseTranscriptionReach' => array(
+		'description' => 'Scrapes data for AI training',
+		'link'        => 'https://www.sunrisetranscription.com/',
 	),
 	'TavilyBot' => array(
 		'description' => 'TavilyBot is a web crawler by Tavily that indexes and extracts content from billions of pages, providing real-time search, extraction, and research data to ground AI agen… More info can be found at https://knownagents.com/agents/tavilybot',
