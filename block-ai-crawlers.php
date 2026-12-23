@@ -5,7 +5,7 @@
  * Author:          Bob Matyas
  * Author URI:      https://www.bobmatyas.com
  * Text Domain:     block-ai-crawlers
- * Version:         1.6.4
+ * Version:         1.6.5
  * Requires at least: 7.1
  * Requires PHP:      8.2
  * License:         GPLv2 or later

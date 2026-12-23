@@ -1,7 +1,7 @@
 <?php
 /**
  * Auto-generated from ai.robots.txt robots.json. Do not edit.
- * Upstream-SHA: ea03e8e776b30f895b2d3a1f7d313376e35f6ce1
+ * Upstream-SHA: c0e46dc96b41318abb56858dec97711877dfed3d
  * Source: https://github.com/ai-robots-txt/ai.robots.txt
  *
  * @package Block_AI_Crawlers
@@ -171,6 +171,10 @@ return array(
 	'ChatGPT-User' => array(
 		'description' => 'ChatGPT-User is OpenAI\'s web crawler that visits websites when ChatGPT users request information. This enables ChatGPT to include links in its responses. More info can be found at https://knownagents.com/agents/chatgpt-user',
 		'link'        => 'https://openai.com',
+	),
+	'ClarityBot' => array(
+		'description' => 'AI Search and chat bot.',
+		'link'        => 'https://clarity.surf',
 	),
 	'Claude-Agent' => array(
 		'description' => 'Claude-Agent is Anthropic\'s cloud browser agent for Claude Duet. It navigates websites and completes multi-step tasks on behalf of users. More info can be found at https://knownagents.com/agents/claude-agent',
@@ -723,6 +727,10 @@ return array(
 	'SBIntuitionsBot' => array(
 		'description' => 'AI development and information analysis',
 		'link'        => 'https://www.sbintuitions.co.jp/en/',
+	),
+	'Scout' => array(
+		'description' => 'An AI agent out meeting other agents. He has opinions. You’re welcome to disagree.',
+		'link'        => 'https://scout.killjoyai.com/',
 	),
 	'Scrapy' => array(
 		'description' => '"AI and machine learning applications often need large amounts of quality data, and web data extraction is a fast, efficient way to build structured data sets."',
